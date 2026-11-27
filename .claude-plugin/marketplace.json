@@ -1,0 +1,11 @@
+{
+  "name": "gemini-skill-builder",
+  "owner": { "name": "Daniel Rosehill", "url": "https://github.com/danielrosehill" },
+  "plugins": [
+    {
+      "name": "gemini-skill-builder",
+      "source": "./",
+      "description": "Create and manage Gemini app skills from Claude Code by driving gemini.google.com in a browser (no public API exists)."
+    }
+  ]
+}
