@@ -98,7 +98,7 @@ It is also listed in the `danielrosehill` marketplace
 
 ## Complementary plugins
 
-- [`skill-this`](https://github.com/danielrosehill/Skill-This): Turn a workflow into a reusable skill, or improve an existing one with what you just learned, and publish it
+- [`skill-genie`](https://github.com/danielrosehill/Skill-Genie): Turn a workflow into a reusable skill, or improve an existing one with what you just learned, and publish it
 
 ## License
 

@@ -1,6 +1,6 @@
 {
   "name": "gemini-skill-builder",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Create and manage skills in the Gemini app (gemini.google.com) from Claude Code by driving a signed-in browser: create from a SKILL.md folder (or convert a Claude Code skill), update, list, inspect, delete, and migrate a Gem to a skill. Google has no API for Gemini app skills, so this is browser automation and will break when the UI changes.",
   "author": { "name": "Daniel Rosehill", "url": "https://github.com/danielrosehill" },
   "repository": "https://github.com/danielrosehill/Gemini-App-Skills-Claude-Plugin",
