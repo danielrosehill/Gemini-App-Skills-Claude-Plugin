@@ -96,6 +96,10 @@ It is also listed in the `danielrosehill` marketplace
 - `references/builder-mechanics.md`: URLs, selectors, snippets, dated facts, what's unverified.
 - `scripts/convert_skill.py`: skill folder → Gemini upload folder.
 
+## Complementary plugins
+
+- [`skill-this`](https://github.com/danielrosehill/Skill-This): Turn a workflow into a reusable skill, or improve an existing one with what you just learned, and publish it
+
 ## License
 
 MIT
